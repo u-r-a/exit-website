@@ -1,0 +1,35 @@
+.details-page {
+  max-width: 700px;
+}
+
+.page-eyebrow {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--maroon);
+  margin-bottom: 8px;
+}
+
+.page-title {
+  font-family: var(--font-display);
+  font-size: 36px;
+  font-weight: 400;
+  margin-bottom: 32px;
+}
+
+.details-section {
+  margin-bottom: 28px;
+}
+
+.details-section h2 {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.details-section p {
+  font-size: 15px;
+  color: var(--text-muted);
+  line-height: 1.7;
+}

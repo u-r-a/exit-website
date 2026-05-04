@@ -1,0 +1,132 @@
+.landing {
+  text-align: center;
+}
+
+.landing-hero {
+  background: var(--white);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 48px 40px;
+  margin-bottom: 32px;
+}
+
+.landing-eyebrow {
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: var(--maroon);
+  margin-bottom: 8px;
+}
+
+.landing-name {
+  font-family: var(--font-display);
+  font-size: 42px;
+  font-weight: 400;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
+.landing-club {
+  font-size: 16px;
+  color: var(--text-muted);
+  margin-bottom: 24px;
+}
+
+.landing-meta-block {
+  display: inline-block;
+  background: var(--maroon-light);
+  border-left: 3px solid var(--maroon);
+  padding: 12px 24px;
+  border-radius: 0 8px 8px 0;
+  margin-bottom: 28px;
+  text-align: left;
+}
+
+.landing-when {
+  font-size: 15px;
+  color: var(--text-primary);
+}
+
+.landing-where {
+  font-size: 14px;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.landing-hook {
+  font-size: 20px;
+  font-weight: 600;
+  color: var(--text-primary);
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+.landing-lead {
+  font-size: 15px;
+  color: var(--text-muted);
+  line-height: 1.7;
+  max-width: 540px;
+  margin: 0 auto;
+}
+
+.landing-actions {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.link-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 28px;
+  font-size: 15px;
+  font-weight: 600;
+  font-family: var(--font-body);
+  border-radius: 6px;
+  text-decoration: none;
+  transition: all 0.2s;
+  cursor: pointer;
+}
+
+.link-button-primary {
+  background: var(--maroon);
+  color: var(--white);
+}
+
+.link-button-primary:hover {
+  background: #7a1526;
+  text-decoration: none;
+}
+
+.link-button-quiet {
+  background: var(--white);
+  color: var(--text-primary);
+  border: 1px solid var(--border);
+}
+
+.link-button-quiet:hover {
+  border-color: var(--text-muted);
+  text-decoration: none;
+}
+
+.landing-contact {
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+@media (max-width: 768px) {
+  .landing-hero {
+    padding: 32px 20px;
+  }
+
+  .landing-name {
+    font-size: 28px;
+  }
+
+  .landing-hook {
+    font-size: 18px;
+  }
+}

@@ -1,0 +1,57 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --cream: #f5f0ea;
+  --cream-dark: #ece5dc;
+  --maroon: #9b1b30;
+  --maroon-light: #f9f0f1;
+  --text-primary: #1a1a1a;
+  --text-secondary: #454039;
+  --text-muted: #6b6560;
+  --border: #d9d2c9;
+  --white: #ffffff;
+
+  --font-body: 'Lexend', sans-serif;
+  --font-display: 'Righteous', cursive;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--cream);
+  color: var(--text-primary);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  color: var(--maroon);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+h1, h2, h3, h4 {
+  line-height: 1.2;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+ul {
+  list-style: none;
+}
